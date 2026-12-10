@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b15">
+  <meta name="description" content="LCK SCRIPT — scripts, projetos e novidades.">
+  <title>LCK SCRIPT | Oficial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="LCK SCRIPT início"><span class="brand-mark">L</span><span>LCK <b>SCRIPT</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#inicio">Início</a><a href="#scripts">Scripts</a><a href="#breve">Em breve</a><a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <div class="avatar-wrap"><img id="profileImage" src="assets/perfil.png" alt="Foto de perfil LCK" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="avatar-fallback">LCK</div></div>
+      <div class="eyebrow"><span class="live-dot"></span> PROJETOS • SCRIPTS • NOVIDADES</div>
+      <h1>LCK <span>SCRIPT</span></h1>
+      <p class="hero-copy">Bem-vindo ao espaço oficial da LCK SCRIPT.<br>Confira os projetos disponíveis e acompanhe os próximos lançamentos.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#scripts">Ver scripts <span>↘</span></a>
+        <a class="button ghost" href="https://youtube.com/@lck_script" target="_blank" rel="noopener">Meu YouTube ↗</a>
+      </div>
+      <div class="hero-line"><span></span> TECNOLOGIA • COMUNIDADE • CRIATIVIDADE <span></span></div>
+    </section>
+
+    <section class="section" id="scripts">
+      <div class="section-heading"><div><div class="eyebrow">BIBLIOTECA</div><h2>Scripts <span>disponíveis</span></h2></div><span class="section-count" id="availableCount">0 projetos</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="TODOS">Todos</button>
+        <button class="filter" data-category="BLOX FRUITS">Blox Fruits</button>
+        <button class="filter" data-category="MURDER MYSTERY 2">Murder Mystery 2</button>
+        <button class="filter" data-category="PIGGY">Piggy</button>
+        <button class="filter" data-category="OUTROS">Outros</button>
+      </div>
+      <div class="script-grid" id="availableGrid"></div>
+      <div class="empty-state" id="availableEmpty"><span class="empty-icon">⌘</span><h3>Nenhum script publicado ainda</h3><p>Os scripts disponíveis aparecerão aqui quando você adicionar os dados e o código no arquivo <b>script.js</b>.</p></div>
+    </section>
+
+    <section class="section upcoming-section" id="breve">
+      <div class="section-heading"><div><div class="eyebrow">PRÓXIMOS LANÇAMENTOS</div><h2>Em <span>desenvolvimento</span></h2></div><span class="status-pill"><i></i> EM BREVE</span></div>
+      <p class="section-intro">Veja os projetos que estão sendo preparados. As imagens e os nomes serão os que você adicionar.</p>
+      <div class="script-grid" id="upcomingGrid"></div>
+      <div class="empty-state" id="upcomingEmpty"><span class="empty-icon">◈</span><h3>Novidades a caminho</h3><p>Adicione as fotos dos seus projetos no arquivo <b>assets</b> e configure os cards no <b>script.js</b>.</p></div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-symbol">L</div>
+      <div><div class="eyebrow">SOBRE O PROJETO</div><h2>Uma identidade. <span>Vários projetos.</span></h2><p>A LCK SCRIPT reúne projetos, atualizações e novidades em um só lugar. Acompanhe os lançamentos pelos canais oficiais.</p><a class="text-link" href="https://youtube.com/@lck_script" target="_blank" rel="noopener">Acessar canal do YouTube ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">L</span><span>LCK <b>SCRIPT</b></span></a><span>© <span id="year"></span> LCK SCRIPT. Todos os direitos reservados.</span><a href="#inicio" class="back-top">Voltar ao topo ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

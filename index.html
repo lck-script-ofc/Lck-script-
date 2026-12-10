@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#03070D" />
+<title>LCK SCRIPT — Scripts, projetos e novidades</title>
+<meta name="description" content="LCK SCRIPT — área oficial com scripts disponíveis, próximos lançamentos e novidades." />
+
+<!-- Fontes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body>
+
+<!-- ===== FUNDO ANIMADO ===== -->
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+
+<!-- ===== TOPBAR ===== -->
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#inicio" class="logo" aria-label="LCK SCRIPT - Início">
+      <span class="logo-mark">LCK</span>
+      <span class="logo-text">SCRIPT</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#inicio"  class="nav-link" data-nav="inicio">INÍCIO</a>
+      <a href="#scripts" class="nav-link" data-nav="scripts">SCRIPTS</a>
+      <a href="#embreve" class="nav-link" data-nav="embreve">EM BREVE</a>
+      <a href="#sobre"   class="nav-link" data-nav="sobre">SOBRE</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== HERO / PERFIL ===== -->
+  <section id="inicio" class="hero">
+    <div class="container hero-inner">
+
+      <div class="avatar-wrap">
+        <span class="avatar-ring" aria-hidden="true"></span>
+        <div class="avatar">
+          <!-- COLOQUE SUA FOTO EM: assets/perfil.jpg -->
+          <img src="assets/perfil.jpg" alt="Foto de perfil LCK SCRIPT"
+               onerror="this.style.display='none'" />
+          <span class="avatar-ph" aria-hidden="true">LCK</span>
+        </div>
+      </div>
+
+      <h1 class="brand">LCK<span>SCRIPT</span></h1>
+      <p class="tagline">Scripts, projetos e novidades</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" id="heroYoutube" href="#" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+          YOUTUBE
+        </a>
+      </div>
+
+      <div class="socials" id="socials" aria-label="Redes sociais"></div>
+
+    </div>
+  </section>
+
+  <!-- ===== SCRIPTS DISPONÍVEIS ===== -->
+  <section id="scripts" class="section">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="section-kicker">BIBLIOTECA</span>
+        <h2>SCRIPTS DISPONÍVEIS</h2>
+        <p>Escolha um script, copie o código ou baixe o arquivo .txt.</p>
+      </header>
+
+      <div class="filters reveal" id="filters" role="tablist" aria-label="Filtrar por categoria"></div>
+
+      <div class="grid" id="scriptsGrid"></div>
+      <p class="empty" id="scriptsEmpty" hidden>Nenhum script nesta categoria ainda.</p>
+    </div>
+  </section>
+
+  <!-- ===== PRÓXIMOS LANÇAMENTOS ===== -->
+  <section id="embreve" class="section">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="section-kicker">PRÓXIMOS LANÇAMENTOS</span>
+        <h2>EM BREVE</h2>
+        <p>Projetos em desenvolvimento. As imagens são divulgações dos próximos lançamentos.</p>
+      </header>
+
+      <div class="grid" id="soonGrid"></div>
+      <p class="empty" id="soonEmpty" hidden>Nenhum lançamento em desenvolvimento no momento.</p>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="about glass reveal">
+        <span class="section-kicker">SOBRE</span>
+        <h2>LCK SCRIPT</h2>
+        <p>
+          Este é o espaço oficial da <strong>LCK SCRIPT</strong>. Aqui você encontra os scripts
+          publicados, os projetos que estão em desenvolvimento e as novidades do canal.
+        </p>
+        <p>
+          Todo o conteúdo é divulgado pelo YouTube. Antes de usar qualquer script, leia as
+          instruções e as informações da chave exibidas no próprio card.
+        </p>
+
+        <ul class="about-list">
+          <li><span class="dot"></span> Scripts organizados por jogo</li>
+          <li><span class="dot"></span> Código com cópia rápida e download .txt</li>
+          <li><span class="dot"></span> Seção exclusiva de próximos lançamentos</li>
+          <li><span class="dot"></span> Atualizações constantes</li>
+        </ul>
+
+        <a class="btn btn-primary" id="sobreYoutube" href="#" target="_blank" rel="noopener">
+          ACESSAR O CANAL
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== RODAPÉ ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">LCK</span>
+      <span class="logo-text">SCRIPT</span>
+    </div>
+
+    <p class="footer-name" id="footerName">Criado por LCK</p>
+
+    <a class="footer-link" id="footerYoutube" href="#" target="_blank" rel="noopener">YouTube</a>
+
+    <p class="footer-rights" id="footerRights">© LCK SCRIPT. Todos os direitos reservados.</p>
+    <p class="footer-version" id="footerVersion">v1.0.0</p>
+  </div>
+</footer>
+
+<!-- ===== MODAL ===== -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h3 id="modalTitle">—</h3>
+      <button class="modal-close" data-close aria-label="Fechar">&times;</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
